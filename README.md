@@ -51,7 +51,6 @@
 
 ### 📌 Featured Projects
 
-> پین کردن ۶ ریپوی برتر (ترکیبی از Embedded / Web / AI) از بخش "Customize your pins" پروفایل گیت‌هاب
 
 ---
 
